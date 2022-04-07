@@ -13,9 +13,9 @@ Sprint 1 developing the Main Menu and its Related Functions.
 Sprint 2 developing the Sub Menu and its Operations.
 
 4) IMPROVEMENT RECOMMENDATIONS.
-1) Solution can be Extended to folders and Recursive folder structure to be more demanding.
-2) Security at file and Folder levels can be added advantage.
-3) User and Access control in Application  can be Introduced.
+a) Solution can be Extended to folders and Recursive folder structure to be more demanding.
+b) Security at file and Folder levels can be added advantage.
+c) User and Access control in Application  can be Introduced.
 
 
  
